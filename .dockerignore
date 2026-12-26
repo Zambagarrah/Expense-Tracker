@@ -1,0 +1,22 @@
+node_modules
+dist
+.git
+.gitignore
+.vscode
+.idea
+package-lock.json
+test_suite_analysis
+managed_context
+.mcp.json
+.gitmodules
+.bashrc
+.bash_profile
+.profile
+.zshrc
+.zprofile
+.gitconfig
+.ripgreprc
+*.log
+
+# Backend is built separately from server/Dockerfile
+server

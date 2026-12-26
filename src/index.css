@@ -1,0 +1,137 @@
+:root {
+  color-scheme: light dark;
+}
+
+body {
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Keeps flex/grid children from stretching past their container. */
+.min-w-0 {
+  min-width: 0;
+}
+
+.card {
+  border-radius: 0.75rem;
+}
+
+.navbar .nav-link {
+  border-radius: 0.5rem;
+}
+
+/* The person icon labels the account menu well enough - drop the caret so the
+   nav keeps fitting on one row. */
+#account-menu::after {
+  display: none;
+}
+
+.table > :not(caption) > * > * {
+  padding-block: 0.75rem;
+}
+
+/* Theme-aware table header (Bootstrap's .table-light stays light in dark mode). */
+.table > thead {
+  background-color: var(--bs-tertiary-bg);
+}
+
+.progress {
+  background-color: var(--bs-secondary-bg);
+}
+
+/*
+ * On dark surfaces the base success/danger hues drop to ~3.4:1. Bootstrap's
+ * emphasis variants keep the semantic colour while clearing WCAG AA.
+ */
+/*
+ * Semantic amount colours, tuned per theme. Bootstrap's base success/danger
+ * hues land at ~4.3:1 on the light surface and ~3.4:1 on the dark one; these
+ * shades keep the meaning while clearing WCAG AA on both.
+ */
+[data-bs-theme='light'] .text-success {
+  color: #146c43 !important;
+}
+
+[data-bs-theme='light'] .text-danger {
+  color: #b02a37 !important;
+}
+
+[data-bs-theme='dark'] .text-success {
+  color: var(--bs-success-text-emphasis) !important;
+}
+
+[data-bs-theme='dark'] .text-danger {
+  color: var(--bs-danger-text-emphasis) !important;
+}
+
+[data-bs-theme='light'] .btn-outline-success {
+  --bs-btn-color: #146c43;
+  --bs-btn-border-color: #146c43;
+}
+
+[data-bs-theme='light'] .btn-outline-danger {
+  --bs-btn-color: #b02a37;
+  --bs-btn-border-color: #b02a37;
+}
+
+/* Bootstrap 5.3 leaves outline buttons on their base hue, which sits at ~3:1
+   on a dark surface. The emphasis tints keep the meaning and pass AA. */
+[data-bs-theme='dark'] .btn-outline-primary {
+  --bs-btn-color: var(--bs-primary-text-emphasis);
+  --bs-btn-border-color: var(--bs-primary-text-emphasis);
+}
+
+[data-bs-theme='dark'] .btn-outline-secondary {
+  --bs-btn-color: var(--bs-secondary-text-emphasis);
+  --bs-btn-border-color: var(--bs-secondary-text-emphasis);
+}
+
+[data-bs-theme='dark'] .btn-outline-success {
+  --bs-btn-color: var(--bs-success-text-emphasis);
+  --bs-btn-border-color: var(--bs-success-text-emphasis);
+}
+
+[data-bs-theme='dark'] .btn-outline-danger {
+  --bs-btn-color: var(--bs-danger-text-emphasis);
+  --bs-btn-border-color: var(--bs-danger-text-emphasis);
+}
+
+[data-bs-theme='dark'] .btn-outline-primary,
+[data-bs-theme='dark'] .btn-outline-secondary,
+[data-bs-theme='dark'] .btn-outline-success,
+[data-bs-theme='dark'] .btn-outline-danger {
+  --bs-btn-disabled-color: var(--bs-secondary-color);
+  --bs-btn-disabled-border-color: var(--bs-border-color);
+}
+
+.toast-container .toast {
+  min-width: 280px;
+}
+
+button.page-link {
+  cursor: pointer;
+}
+
+@media (max-width: 575.98px) {
+  .navbar-brand {
+    font-size: 1rem;
+  }
+}
+
+@media print {
+  .navbar,
+  .toast-container,
+  footer,
+  .btn {
+    display: none !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    transition-duration: 0.001ms !important;
+  }
+}
