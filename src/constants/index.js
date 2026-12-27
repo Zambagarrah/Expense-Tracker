@@ -6,24 +6,24 @@ export const TX_TYPES = {
 };
 
 export const DEFAULT_CATEGORIES = [
-  { id: 'salary', name: 'Salary', type: TX_TYPES.INCOME, color: '#198754', icon: 'bi-cash-stack' },
-  { id: 'business', name: 'Business', type: TX_TYPES.INCOME, color: '#20c997', icon: 'bi-briefcase' },
-  { id: 'investments', name: 'Investments', type: TX_TYPES.INCOME, color: '#0dcaf0', icon: 'bi-graph-up-arrow' },
-  { id: 'gifts', name: 'Gifts', type: TX_TYPES.INCOME, color: '#6f42c1', icon: 'bi-gift' },
-  { id: 'other-income', name: 'Other Income', type: TX_TYPES.INCOME, color: '#0d6efd', icon: 'bi-plus-circle' },
+  { id: 'salary', name: 'Salary', type: TX_TYPES.INCOME, color: '#15803D', icon: 'bi-cash-stack' },
+  { id: 'business', name: 'Business', type: TX_TYPES.INCOME, color: '#0F766E', icon: 'bi-briefcase' },
+  { id: 'investments', name: 'Investments', type: TX_TYPES.INCOME, color: '#0E7490', icon: 'bi-graph-up-arrow' },
+  { id: 'gifts', name: 'Gifts', type: TX_TYPES.INCOME, color: '#A16207', icon: 'bi-gift' },
+  { id: 'other-income', name: 'Other Income', type: TX_TYPES.INCOME, color: '#4D7C0F', icon: 'bi-plus-circle' },
 
-  { id: 'food', name: 'Food & Groceries', type: TX_TYPES.EXPENSE, color: '#fd7e14', icon: 'bi-basket' },
-  { id: 'transport', name: 'Transport', type: TX_TYPES.EXPENSE, color: '#0d6efd', icon: 'bi-bus-front' },
-  { id: 'housing', name: 'Rent & Housing', type: TX_TYPES.EXPENSE, color: '#6610f2', icon: 'bi-house-door' },
-  { id: 'utilities', name: 'Utilities', type: TX_TYPES.EXPENSE, color: '#0dcaf0', icon: 'bi-lightning-charge' },
-  { id: 'health', name: 'Health', type: TX_TYPES.EXPENSE, color: '#d63384', icon: 'bi-heart-pulse' },
-  { id: 'education', name: 'Education', type: TX_TYPES.EXPENSE, color: '#6f42c1', icon: 'bi-mortarboard' },
-  { id: 'entertainment', name: 'Entertainment', type: TX_TYPES.EXPENSE, color: '#e83e8c', icon: 'bi-controller' },
-  { id: 'subscriptions', name: 'Subscriptions', type: TX_TYPES.EXPENSE, color: '#20c997', icon: 'bi-arrow-repeat' },
-  { id: 'personal-care', name: 'Personal Care', type: TX_TYPES.EXPENSE, color: '#d63384', icon: 'bi-scissors' },
-  { id: 'shopping', name: 'Shopping', type: TX_TYPES.EXPENSE, color: '#ffc107', icon: 'bi-bag' },
-  { id: 'savings', name: 'Savings & Investing', type: TX_TYPES.EXPENSE, color: '#198754', icon: 'bi-piggy-bank' },
-  { id: 'other-expense', name: 'Other Expense', type: TX_TYPES.EXPENSE, color: '#6c757d', icon: 'bi-three-dots' },
+  { id: 'food', name: 'Food & Groceries', type: TX_TYPES.EXPENSE, color: '#C2410C', icon: 'bi-basket' },
+  { id: 'transport', name: 'Transport', type: TX_TYPES.EXPENSE, color: '#334155', icon: 'bi-bus-front' },
+  { id: 'housing', name: 'Rent & Housing', type: TX_TYPES.EXPENSE, color: '#7C5E3C', icon: 'bi-house-door' },
+  { id: 'utilities', name: 'Utilities', type: TX_TYPES.EXPENSE, color: '#0E7490', icon: 'bi-lightning-charge' },
+  { id: 'health', name: 'Health', type: TX_TYPES.EXPENSE, color: '#BE185D', icon: 'bi-heart-pulse' },
+  { id: 'education', name: 'Education', type: TX_TYPES.EXPENSE, color: '#854D0E', icon: 'bi-mortarboard' },
+  { id: 'entertainment', name: 'Entertainment', type: TX_TYPES.EXPENSE, color: '#9F1239', icon: 'bi-controller' },
+  { id: 'subscriptions', name: 'Subscriptions', type: TX_TYPES.EXPENSE, color: '#0F766E', icon: 'bi-arrow-repeat' },
+  { id: 'personal-care', name: 'Personal Care', type: TX_TYPES.EXPENSE, color: '#DB2777', icon: 'bi-scissors' },
+  { id: 'shopping', name: 'Shopping', type: TX_TYPES.EXPENSE, color: '#CA8A04', icon: 'bi-bag' },
+  { id: 'savings', name: 'Savings & Investing', type: TX_TYPES.EXPENSE, color: '#15803D', icon: 'bi-piggy-bank' },
+  { id: 'other-expense', name: 'Other Expense', type: TX_TYPES.EXPENSE, color: '#78716C', icon: 'bi-three-dots' },
 ];
 
 export const CURRENCIES = [
