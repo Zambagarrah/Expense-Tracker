@@ -1,129 +1,134 @@
 /*
  * Design tokens. One place defines the palette, surfaces, radii and shadows.
- * Bootstrap's own variables are mapped onto these, so every component picks up
- * the same look without per-component overrides.
+ * Bootstrap's variables are mapped onto these, so every component follows the palette.
+ *
+ * Palette: ink, teal and brass on warm paper neutrals.
+ * Income is green, spending is brick. Teal is reserved for actions.
  */
 
 :root,
 [data-bs-theme='light'] {
-  /* Brand: indigo. Income: emerald. Spending: rose. */
-  --brand-50: #eef2ff;
-  --brand-100: #e0e7ff;
-  --brand-600: #4f46e5;
-  --brand-700: #4338ca;
-  --brand-800: #3730a3;
+  --ink: #1b2430;
+  --teal-800: #115e59;
+  --teal-700: #0f766e;
+  --teal-100: #ccfbf1;
+  --teal-50: #f0fdfa;
+  --brass: #c9a227;
 
-  --page: #f4f6fb;
+  --page: #f6f5f1;
   --surface: #ffffff;
-  --surface-2: #f8fafc;
-  --border: #e3e8f1;
-  --text: #0f172a;
-  --muted: #64748b;
+  --surface-2: #faf9f6;
+  --border: #e6e2d8;
+  --text: #1b2430;
+  --muted: #6b665a;
 
-  --shadow-card: 0 1px 2px rgb(15 23 42 / 0.04), 0 4px 16px rgb(15 23 42 / 0.05);
-  --shadow-lg: 0 12px 40px rgb(15 23 42 / 0.16);
-  --brand-glow: linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%);
+  --shadow-card: 0 1px 2px rgb(27 36 48 / 0.05), 0 2px 10px rgb(27 36 48 / 0.04);
+  --shadow-lg: 0 16px 44px rgb(27 36 48 / 0.16);
+
+  --font-sans: 'Inter Variable', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-display: 'Fraunces Variable', Georgia, 'Times New Roman', serif;
 
   /* Bootstrap mapping */
-  --bs-font-sans-serif: 'Inter Variable', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
-  --bs-body-font-family: var(--bs-font-sans-serif);
+  --bs-font-sans-serif: var(--font-sans);
+  --bs-body-font-family: var(--font-sans);
   --bs-body-bg: var(--page);
   --bs-body-color: var(--text);
   --bs-secondary-color: var(--muted);
   --bs-tertiary-bg: var(--page);
   --bs-secondary-bg: var(--surface-2);
   --bs-border-color: var(--border);
-  --bs-border-color-translucent: rgb(15 23 42 / 0.08);
+  --bs-border-color-translucent: rgb(27 36 48 / 0.08);
   --bs-border-radius: 0.6rem;
   --bs-border-radius-sm: 0.45rem;
   --bs-border-radius-lg: 0.9rem;
   --bs-border-radius-xl: 1.1rem;
-  --bs-focus-ring-color: rgb(79 70 229 / 0.28);
+  --bs-focus-ring-color: rgb(15 118 110 / 0.28);
 
-  --bs-primary: #4f46e5;
-  --bs-primary-rgb: 79, 70, 229;
-  --bs-primary-bg-subtle: #eef2ff;
-  --bs-primary-border-subtle: #c7d2fe;
-  --bs-primary-text-emphasis: #3730a3;
+  --bs-primary: #0f766e;
+  --bs-primary-rgb: 15, 118, 110;
+  --bs-primary-bg-subtle: #f0fdfa;
+  --bs-primary-border-subtle: #99f6e4;
+  --bs-primary-text-emphasis: #115e59;
 
-  --bs-success: #059669;
-  --bs-success-rgb: 5, 150, 105;
-  --bs-success-bg-subtle: #d1fae5;
-  --bs-success-border-subtle: #a7f3d0;
-  --bs-success-text-emphasis: #065f46;
+  --bs-success: #15803d;
+  --bs-success-rgb: 21, 128, 61;
+  --bs-success-bg-subtle: #dcfce7;
+  --bs-success-border-subtle: #bbf7d0;
+  --bs-success-text-emphasis: #14532d;
 
-  --bs-danger: #e11d48;
-  --bs-danger-rgb: 225, 29, 72;
-  --bs-danger-bg-subtle: #ffe4e6;
-  --bs-danger-border-subtle: #fecdd3;
-  --bs-danger-text-emphasis: #9f1239;
+  --bs-danger: #b42318;
+  --bs-danger-rgb: 180, 35, 24;
+  --bs-danger-bg-subtle: #fee4e2;
+  --bs-danger-border-subtle: #fecdca;
+  --bs-danger-text-emphasis: #7a271a;
 
-  --bs-warning: #d97706;
-  --bs-warning-rgb: 217, 119, 6;
+  --bs-warning: #b45309;
+  --bs-warning-rgb: 180, 83, 9;
   --bs-warning-bg-subtle: #fef3c7;
   --bs-warning-border-subtle: #fde68a;
-  --bs-warning-text-emphasis: #92400e;
+  --bs-warning-text-emphasis: #78350f;
 
-  --bs-info: #0284c7;
-  --bs-info-rgb: 2, 132, 199;
-  --bs-info-bg-subtle: #e0f2fe;
-  --bs-info-border-subtle: #bae6fd;
-  --bs-info-text-emphasis: #075985;
+  --bs-info: #0e7490;
+  --bs-info-rgb: 14, 116, 144;
+  --bs-info-bg-subtle: #ecfeff;
+  --bs-info-border-subtle: #a5f3fc;
+  --bs-info-text-emphasis: #155e75;
 
-  --bs-secondary: #64748b;
-  --bs-secondary-rgb: 100, 116, 139;
-  --bs-secondary-bg-subtle: #f1f5f9;
-  --bs-secondary-border-subtle: #e2e8f0;
-  --bs-secondary-text-emphasis: #334155;
+  --bs-secondary: #6b665a;
+  --bs-secondary-rgb: 107, 102, 90;
+  --bs-secondary-bg-subtle: #f1efe8;
+  --bs-secondary-border-subtle: #ded9cb;
+  --bs-secondary-text-emphasis: #3f3b33;
 }
 
 [data-bs-theme='dark'] {
-  --page: #0b1120;
-  --surface: #131c31;
-  --surface-2: #18233b;
-  --border: #26334f;
-  --text: #e7ecf6;
-  --muted: #9aa7c2;
+  --ink: #0e1316;
+  --page: #0e1316;
+  --surface: #161d21;
+  --surface-2: #1d262b;
+  --border: #2a3538;
+  --text: #ecefea;
+  --muted: #a3aba6;
 
-  --shadow-card: 0 1px 2px rgb(0 0 0 / 0.3), 0 6px 20px rgb(0 0 0 / 0.25);
+  --shadow-card: 0 1px 2px rgb(0 0 0 / 0.35), 0 4px 16px rgb(0 0 0 / 0.25);
   --shadow-lg: 0 16px 48px rgb(0 0 0 / 0.55);
 
   --bs-border-color-translucent: rgb(255 255 255 / 0.08);
-  --bs-focus-ring-color: rgb(129 140 248 / 0.35);
+  --bs-focus-ring-color: rgb(45 212 191 / 0.3);
 
-  --bs-primary: #818cf8;
-  --bs-primary-rgb: 129, 140, 248;
-  --bs-primary-bg-subtle: #1e1b4b;
-  --bs-primary-border-subtle: #3730a3;
-  --bs-primary-text-emphasis: #c7d2fe;
+  --bs-primary: #2dd4bf;
+  --bs-primary-rgb: 45, 212, 191;
+  --bs-primary-bg-subtle: #0b2b29;
+  --bs-primary-border-subtle: #115e59;
+  --bs-primary-text-emphasis: #99f6e4;
 
-  --bs-success: #34d399;
-  --bs-success-rgb: 52, 211, 153;
-  --bs-success-bg-subtle: #052e24;
-  --bs-success-border-subtle: #065f46;
-  --bs-success-text-emphasis: #6ee7b7;
+  --bs-success: #4ade80;
+  --bs-success-rgb: 74, 222, 128;
+  --bs-success-bg-subtle: #0f2a1c;
+  --bs-success-border-subtle: #166534;
+  --bs-success-text-emphasis: #bbf7d0;
 
-  --bs-danger: #fb7185;
-  --bs-danger-rgb: 251, 113, 133;
-  --bs-danger-bg-subtle: #3f0b1a;
-  --bs-danger-border-subtle: #881337;
-  --bs-danger-text-emphasis: #fecdd3;
+  --bs-danger: #f97066;
+  --bs-danger-rgb: 249, 112, 102;
+  --bs-danger-bg-subtle: #2d1513;
+  --bs-danger-border-subtle: #7a271a;
+  --bs-danger-text-emphasis: #fecdca;
 
-  --bs-warning: #fbbf24;
-  --bs-warning-rgb: 251, 191, 36;
-  --bs-warning-bg-subtle: #3b2305;
+  --bs-warning: #fcd34d;
+  --bs-warning-rgb: 252, 211, 77;
+  --bs-warning-bg-subtle: #2b2208;
   --bs-warning-border-subtle: #78350f;
-  --bs-warning-text-emphasis: #fde68a;
+  --bs-warning-text-emphasis: #fef3c7;
 
-  --bs-info: #38bdf8;
-  --bs-info-rgb: 56, 189, 248;
-  --bs-info-bg-subtle: #082f49;
-  --bs-info-border-subtle: #075985;
-  --bs-info-text-emphasis: #bae6fd;
+  --bs-info: #67e8f9;
+  --bs-info-rgb: 103, 232, 249;
+  --bs-info-bg-subtle: #0b2a30;
+  --bs-info-border-subtle: #155e75;
+  --bs-info-text-emphasis: #cffafe;
 
-  --bs-secondary: #94a3b8;
-  --bs-secondary-rgb: 148, 163, 184;
-  --bs-secondary-bg-subtle: #1e293b;
-  --bs-secondary-border-subtle: #334155;
-  --bs-secondary-text-emphasis: #cbd5e1;
+  --bs-secondary: #a3aba6;
+  --bs-secondary-rgb: 163, 171, 166;
+  --bs-secondary-bg-subtle: #1d262b;
+  --bs-secondary-border-subtle: #2a3538;
+  --bs-secondary-text-emphasis: #d6dbd4;
 }

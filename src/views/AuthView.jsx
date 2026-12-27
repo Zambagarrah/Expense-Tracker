@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { Alert, Button, Form, Spinner } from 'react-bootstrap';
 import { useAuth } from '../hooks/useAuth';
+import { Logo } from '../components/ui/Logo';
 import { useToast } from '../hooks/useToast';
 import { useTransactions } from '../hooks/useTransactions';
 import { validateCredentials } from '../utils/validation';
@@ -126,9 +127,7 @@ export function AuthView() {
           <div className="card-body p-4">
             <div className="text-center mb-4">
               <h1 className="h4 fw-bold d-flex align-items-center justify-content-center gap-2 mb-1">
-                <span className="brand-mark" aria-hidden="true">
-                  <i className="bi bi-wallet2" />
-                </span>
+                <Logo size={36} />
                 Expense Tracker
               </h1>
               <p className="text-body-secondary small mb-0">

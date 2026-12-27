@@ -1,4 +1,5 @@
 import { useMemo } from 'react';
+import { Logo } from '../ui/Logo';
 import { Dropdown } from 'react-bootstrap';
 import { NAV_ITEMS } from '../../constants';
 import { useAuth } from '../../hooks/useAuth';
@@ -19,9 +20,7 @@ export function NavBar({ route, onNavigate }) {
     <nav className="navbar navbar-expand-lg bg-body-tertiary border-bottom sticky-top">
       <div className="container">
         <span className="navbar-brand fw-bold d-flex align-items-center gap-2 mb-0">
-          <span className="brand-mark" aria-hidden="true">
-            <i className="bi bi-wallet2" />
-          </span>
+          <Logo size={34} />
           Expense Tracker
         </span>
 

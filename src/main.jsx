@@ -8,6 +8,7 @@ import { ErrorBoundary } from './components/ui/ErrorBoundary.jsx';
 import 'bootstrap/dist/css/bootstrap.min.css';
 import 'bootstrap-icons/font/bootstrap-icons.css';
 import '@fontsource-variable/inter';
+import '@fontsource-variable/fraunces';
 // Order matters: tokens and overrides must come after Bootstrap.
 import './styles/tokens.css';
 import './index.css';
